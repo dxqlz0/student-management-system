@@ -44,7 +44,7 @@ student-management-system/
 ## Setup and Running
 
 ```bash
-git clone https://github.com/sammo393/student-management-system
+git clone https://github.com/dxqlz0/student-management-system
 cd student-management-system
 chmod +x main.sh lib/*.sh
 ./main.sh
